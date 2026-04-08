@@ -1,0 +1,9 @@
+version: '3'
+
+services:
+  soundboard:
+    build: .
+    container_name: soundboard-meme
+    ports:
+      - "5783:80"
+    restart: unless-stopped
